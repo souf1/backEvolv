@@ -1,0 +1,20 @@
+{
+  "name": "backevolv",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/server.ts",
+    "start": "bun run src/server.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.17",
+    "bun-types": "latest",
+    "prisma": "^5.9.1"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.9.1",
+    "@supabase/supabase-js": "^2.48.1",
+    "dotenv": "^16.4.4",
+    "zod": "^3.22.4"
+  }
+}
